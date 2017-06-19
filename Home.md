@@ -21,6 +21,7 @@ TTT คือการกำหนดให้ ว่าจะให้เปิ
  
  
 [thingscontrol]
+
 thingscontrol.conf - ไฟล์เก็บค่าที่จำเป็นต่อการใช้งานของโปรแกรม (uri, app id, topic, key, secret . . .)
 
 read.netpie.profile - อ่านค่า profile จาก netpie และสร้าง cron job เพื่อสั่งให้อุปกรณ์ทำงานตามเวลาที่กำหนด บน raspberry pi
@@ -33,8 +34,10 @@ status-update.c - ฟังก์ชั่น ในการกำหนดค�
 
 httpful.phar - rest api for PHP
  
+
  
 [example]
+
 getnetpie.c - ตัวอย่างการอ่านค่าตัวแปรจาก netpie ที่เขียนด้วย C
 
 http-put.c - ตัวอย่างการส่งค่าตัวแปรไป netpie ที่เขียนด้วย C
