@@ -1,7 +1,7 @@
 Welcome to the thingscontrol wiki!
 
 # thingscontrol
-**Things Control** - control anything you want. 
+**Things Control** - control anything as you want. 
 ควบคุมสิ่งที่คุณต้องการ 
  
 จากตัวอย่าง netpie.io rest api https://github.com/netpieio/microgear-restapi
