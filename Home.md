@@ -1,14 +1,14 @@
 Welcome to the thingscontrol wiki!
 
 # thingscontrol
-Things Control - control anything you want. 
+**Things Control** - control anything you want. 
 ควบคุมสิ่งที่คุณต้องการ 
  
 จากตัวอย่าง netpie.io rest api https://github.com/netpieio/microgear-restapi
  
 ใน source code นี้จะประกอบไปด้วย code ที่เขียนขึ้นด้วย C, PHP โดยการใช้ rest api PUT GET topic จากบริการของ netpie โดยจะมีการใช้ library ดังต่อไปนี้ได้แก่ cURL (https://github.com/curl/curl) สำหรับการเรียกใช้ rest api ในภาษา C, json-c (https://github.com/json-c/json-c) สำหรับการแกะค่าที่ได้จาก netpie ซึ่ง netpie จะส่งค่ากลับมาเป็น json array, libconfig (http://www.hyperrealm.com/libconfig/)  สำหรับอ่านค่าจาก file ซึ่งค่าเหล่านี้ได้แก่ ค่าที่ได้จากการสมัครใช้ netpie ได้แก่ application id, key, secret และค่าอื่นที่เรากำหนดขึ้นใช้งาน, wiringPi (http://wiringpi.com/) สำหรับการควบคุม GPIO ของ raspberry pi โดย code ทั้งหมดนี้ ทดสอบการใช้งานบน  raspberry pi 3.
  
-ตัวแปรที่ใช้งานจะมีอยู่ดังนี้
+**ตัวแปรที่ใช้งานจะมีอยู่ดังนี้**
  
 * Profile - สำหรับการตั้งค่าให้อุปกรณ์ทำงาน ในที่นี้จะเป็น profile ที่กำหนดสำหรับการควบคุมการปิดเปิดน้ำ โดยสามารถกำหนดวันทำงานแต่ละวันได้ เช่น จันทร์, อังคาร และกำหนดเวลาเปิดได้ สามเวลา รวมถึงระยะเวลาที่จะให้เปิด (กำหนดได้ค่าเดียว) รูปแบบของ profile เป็นดังนี้ 0123456TTTHHMMHHMMHHMM01 
 ค่า 0123456 คือ วันในสัปดาห์ เริ่มจาก อาทิตย์ … ถึง เสาร์ ถ้าค่าเป็น F หมายถึงไม่ให้ทำงานในวันนั้น ค่า 0 คือวันอาทิตย์ ค่า 6 คือวันเสาร์ 
@@ -20,7 +20,7 @@ TTT คือการกำหนดให้ ว่าจะให้เปิ
 * Control - ควบคุมการทำงานของอุปกรณ์ โดยตรง สั่งให้ทำงาน กำหนดค่าเป็น “ON” หรือ “1”    สั่งให้หยุดทำงาน กำหนดค่าเป็น “OFF” “0”
  
  
-[thingscontrol]
+**[thingscontrol]**
 
 thingscontrol.conf - ไฟล์เก็บค่าที่จำเป็นต่อการใช้งานของโปรแกรม (uri, app id, topic, key, secret . . .)
 
@@ -36,7 +36,7 @@ httpful.phar - rest api for PHP
  
 
  
-[example]
+**[example]**
 
 getnetpie.c - ตัวอย่างการอ่านค่าตัวแปรจาก netpie ที่เขียนด้วย C
 
