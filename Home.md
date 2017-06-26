@@ -44,6 +44,7 @@ status-update.c - ฟังก์ชั่น ในการกำหนดค�
 
 httpful.phar - rest api for PHP
  
+getprofile.sh - script ที่ถูกเรียกจาก supervisor เพื่อเรียกให้อ่านค่า profile จาก netpie ทำงานวนรอบตลอดทุก 5 วินาที  
 
  
 **[example]**
