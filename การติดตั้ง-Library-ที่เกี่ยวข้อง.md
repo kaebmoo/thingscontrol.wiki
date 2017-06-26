@@ -30,6 +30,9 @@ Read --> http://wiringpi.com/download-and-install/ และ http://wiringpi.com
 
 คำสั่ง gpio readall มีประโยชน์ในการดูตำแหน่งขา และหมายเลขต่าง ๆ ของ pin (GPIO, BCM, wPi) กรณีใช้กับ automation phat (มี relay ตัวเดียว) ขาของ Relay คือหมายเลข 16 กรณีที่เขียนในโปรแกรม, ถ้าสั่งด้วยคำสั่ง gpio คือขาที่ 27 !!!  ตำแหน่งของ pinout ดูได้จากที่นี่ https://pinout.xyz/pinout/automation_phat# 
 
+RTC module : 
+ใช้ PiRTC, chip PCF8523 https://pinout.xyz/pinout/pirtc# อ่านวิธีการติดตั้งที่นี่ https://learn.adafruit.com/adding-a-real-time-clock-to-raspberry-pi/set-up-and-test-i2c ในไฟล์ /boot/config.txt ให้เพิ่ม บรรทัดเข้าไป ด้วยคำสั่ง dtoverlay=i2c-rtc,pcf8523 ที่เหลือทำตามคำแนะนำใน web adafruit  
+
 more information : 
 
 Using the cURL library on the Raspberry Pi
