@@ -28,7 +28,7 @@ WiringPi - เพื่อควบคุมการทำงานของ GP
 
 Read --> http://wiringpi.com/download-and-install/ และ http://wiringpi.com/the-gpio-utility/
 
-คำสั่ง gpio readall มีประโยชน์ในการดูตำแหน่งขา และหมายเลขต่าง ๆ ของ pin (GPIO, BCM, wPi) กรณีใช้กับ automation phat ขาของ Relay คือหมายเลข 16 กรณีที่เขียนในโปรแกรม, ถ้าสั่งด้วยคำสั่ง gpio คือขาที่ 27 !!!  
+คำสั่ง gpio readall มีประโยชน์ในการดูตำแหน่งขา และหมายเลขต่าง ๆ ของ pin (GPIO, BCM, wPi) กรณีใช้กับ automation phat (มี relay ตัวเดียว) ขาของ Relay คือหมายเลข 16 กรณีที่เขียนในโปรแกรม, ถ้าสั่งด้วยคำสั่ง gpio คือขาที่ 27 !!!  ตำแหน่งของ pinout ดูได้จากที่นี่ https://pinout.xyz/pinout/automation_phat# 
 
 more information : 
 
