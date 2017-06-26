@@ -1,12 +1,14 @@
-
-sudo apt-get install libconfig-dev
-
 sudo apt-get install php5-curl
 
-sudo apt-get install libcurl4-openssl-dev
+sudo apt-get install libcurl4-openssl-dev - cURL สำหรับ C
 
-sudo apt-get install libtool autoconf automake
+sudo apt-get install libconfig-dev - - ใช้สำหรับการอ่านค่า configuration file สำหรับ C
 
+sudo apt-get install libtool autoconf automake - สำหรับการ compile json-c 
+
+apt-get install supervisor (read --> https://www.digitalocean.com/community/tutorials/how-to-install-and-manage-supervisor-on-ubuntu-and-debian-vps) ใช้สำหรับการควบคุมให้ script ทำงาน 
+
+install json-c : 
 
 $ git clone https://github.com/json-c/json-c.git
 
@@ -22,9 +24,11 @@ $ sudo make install
 
 $ make check
 
-WiringPi 
+WiringPi - เพื่อควบคุมการทำงานของ GPIO 
 
-Read --> http://wiringpi.com/download-and-install/ 
+Read --> http://wiringpi.com/download-and-install/ และ http://wiringpi.com/the-gpio-utility/
+
+คำสั่ง gpio readall มีประโยชน์ในการดูตำแหน่งขา และหมายเลขต่าง ๆ ของ pin (GPIO, BCM, wPi) กรณีใช้กับ automation phat ขาของ Relay คือหมายเลข 16 กรณีที่เขียนในโปรแกรม, ถ้าสั่งด้วยคำสั่ง gpio คือขาที่ 27 !!!  
 
 more information : 
 
