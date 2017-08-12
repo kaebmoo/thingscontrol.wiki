@@ -29,6 +29,16 @@ TTT คือการกำหนดให้ ว่าจะให้เปิ
 * Status - สถานะการทำงานของอุปกรณ์ นอกจากเป็นตัวบอกสถานะแล้วยังสามารถใช้กำหนดให้เปิดหรือปิดอุปกรณ์ได้ ขึ้นอยู่กับการเรียกใช้โปรแกรม 
 
 * Control - ควบคุมการทำงานของอุปกรณ์ โดยตรง สั่งให้ทำงาน กำหนดค่าเป็น “ON” หรือ “1”    สั่งให้หยุดทำงาน กำหนดค่าเป็น “OFF” “0”
+
+
+**ตัวอย่าง crontab ที่ถูกสร้างจาก profile**
+
+52 06 * * 0,1,2,3,4,5,6 /home/pi/thingscontrol/bin/thingsontimer 01 0 >> /var/log/thingsontimer.log 2>&1
+
+00 12 * * 0,1,2,3,4,5,6 /home/pi/thingscontrol/bin/thingsontimer 01 0 >> /var/log/thingsontimer.log 2>&1
+
+57 08 * * 0,1,2,3,4,5,6 /home/pi/thingscontrol/bin/thingsontimer 01 0 >> /var/log/thingsontimer.log 2>&1
+
  
  
 **[thingscontrol]**
