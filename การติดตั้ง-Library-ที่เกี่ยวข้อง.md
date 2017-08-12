@@ -33,6 +33,8 @@ Read --> http://wiringpi.com/download-and-install/ และ http://wiringpi.com
 RTC module : 
 ใช้ PiRTC, chip PCF8523 https://pinout.xyz/pinout/pirtc# อ่านวิธีการติดตั้งที่นี่ https://learn.adafruit.com/adding-a-real-time-clock-to-raspberry-pi/set-up-and-test-i2c ในไฟล์ /boot/config.txt ให้เพิ่ม บรรทัดเข้าไป ด้วยคำสั่ง dtoverlay=i2c-rtc,pcf8523 ที่เหลือทำตามคำแนะนำใน web adafruit  
 
+Supervisor is a client/server system that allows its users to monitor and control a number of processes on UNIX-like operating systems. http://supervisord.org/ ใช้สำหรับ ควบคุม shell script ให้ทำงาน วนรอบ เนื่องจากถ้าสั่งการวนรอบใน shell script จะมีปัญหาเรื่อง zombie process ดังนั้นจึงให้ shell script exit 0 แล้วให้ supervisor เรียกทำงานใหม่ โดยหน่วงเวลาก่อน exit 0 นอกจากนี้เรายังสามารถ ควบคุมสั่งหยุด สั่งทำงาน ผ่าน supervisor ได้อีกด้วย 
+
 more information : 
 
 Using the cURL library on the Raspberry Pi
